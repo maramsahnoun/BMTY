@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Node (si jamais tu en utilises)
+node_modules/
+
+# Environment files
+.env
+
+# OS
+.DS_Store
+Thumbs.db

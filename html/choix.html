@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voitures BMW - BMW Fan Hub</title>
+  <!-- Lien vers Bootstrap -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <!-- Lien vers ton fichier CSS -->
+  <link rel="stylesheet" href="../css/cars.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero-cars">
+    <div class="overlay">
+      <div class="hero-content text-center">
+        <h1 class="hero-title">Découvrez notre collection BMW</h1>
+        <p class="hero-subtitle">Une gamme premium, conçue pour les passionnés de performance.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barre de recherche -->
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-md-8 offset-md-2">
+        <form class="d-flex" id="searchForm">
+          <input
+            class="form-control me-2"
+            type="text"
+            id="searchInput"
+            placeholder="Recherchez une voiture par modèle ou description..."
+            aria-label="Search"
+          />
+          <button class="btn btn-primary" type="submit">Rechercher</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section des voitures -->
+  <div class="container mt-5">
+    <div class="row" id="car-list">
+      <!-- Voiture 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/bmw-series-1.png" class="card-img-top" alt="BMW Série 1">
+          <div class="card-body">
+            <h5 class="card-title">BMW Série 1</h5>
+            <p class="card-text">Un design sportif pour les aventures urbaines.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/bmw-series-1.png')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/bmw-1-series-BLEU.png')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/bmw-1-series-BLANC.jpg')">Blanc</button>
+            </div>
+            
+  
+  <!-- Bouton pour les détails -->
+  <button 
+  class="btn btn-primary mt-3 btn-details" 
+  onclick="openPopup(
+    'BMW Série 1', 
+    'Un design sportif pour les aventures urbaines.', 
+    '../resources/bmw-series-1.png', 
+    '150 900 DT', 
+    {
+      moteur: 'Moteur essence 4 cylindres 1.5L',
+      puissance: '140 chevaux',
+      consommation: '5,7 L / 100 km',
+      options: [
+        'Écran tactile 8,8 pouces',
+        'Système audio Harman Kardon',
+        'Sellerie en cuir',
+        'Assistant de conduite'
+      ]
+    }
+  )">
+  Voir les détails
+</button>
+  <!-- Bouton pour ajouter au panier -->
+  <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW Série 1', '35 000 €')">Ajouter au panier</button>
+
+          </div>
+        </div>
+      </div>
+  
+      <!-- Voiture 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/bmw2noir.jpg" class="card-img-top" alt="BMW Série 2">
+          <div class="card-body">
+            <h5 class="card-title">BMW Série 2</h5>
+            <p class="card-text">La performance compacte, élégante et puissante.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/bmw2noir.jpg')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/bmw2bleu.jpg')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/bmw-series-2.jpg')">Blanc</button>
+            </div>
+      
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW Série 2', 
+                'La performance compacte, élégante et puissante.', 
+                '../resources/bmw2noir.jpg', 
+                '180 900 DT', 
+                {
+                  moteur: 'Moteur 4 cylindres en ligne 2.0L TwinPower Turbo',
+                  puissance: '184 chevaux',
+                  consommation: '6,2 L / 100 km',
+                  options: [
+                    'Système Hi-Fi Harman Kardon',
+                    'Toit ouvrant panoramique',
+                    'Sièges sport en cuir Dakota',
+                    'BMW Live Cockpit Professional'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+      
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW Série 2', '180 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+        <!-- Voiture 3 -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="../resources/bmw3noir.png" class="card-img-top" alt="BMW Série 3">
+            <div class="card-body">
+              <h5 class="card-title">BMW Série 3</h5>
+              <p class="card-text">Une berline de luxe conçue pour les passionnés.</p>
+              
+              <!-- Choix de couleur -->
+              <p class="mb-2">Choisissez une couleur :</p>
+              <div class="btn-group" role="group" aria-label="Choix de couleur">
+                <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/bmw3noir.png')">Noir</button>
+                <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/bmw3bleu.png')">Bleu</button>
+                <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/bmw3blanc.jpg')">Blanc</button>
+              </div>
+        
+              <!-- Bouton pour les détails -->
+              <button 
+                class="btn btn-primary mt-3 btn-details" 
+                onclick="openPopup(
+                  'BMW Série 3', 
+                  'Une berline de luxe conçue pour les passionnés.', 
+                  '../resources/bmw3noir.png', 
+                  '200 900 DT', 
+                  {
+                    moteur: 'Moteur 4 cylindres en ligne TwinPower Turbo',
+                    puissance: '258 chevaux',
+                    consommation: '6,8 L / 100 km',
+                    options: [
+                      'BMW Intelligent Personal Assistant',
+                      'Affichage tête haute HUD',
+                      'Système de stationnement automatique',
+                      'Suspension adaptative M Sport'
+                    ]
+                  }
+                )">
+                Voir les détails
+              </button>
+        
+              <!-- Bouton pour ajouter au panier -->
+              <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW Série 3', '200 900 DT')">
+                Ajouter au panier
+              </button>
+            </div>
+          </div>
+        </div>
+      <!-- Voiture 4 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/X1NOIR.png" class="card-img-top" alt="BMW X1">
+          <div class="card-body">
+            <h5 class="card-title">BMW X1</h5>
+            <p class="card-text">Le SUV compact et agile, idéal pour les aventures urbaines.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/X1NOIR.png')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/X1BLEU.png')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/X1BLANC.png')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW X1', 
+                'Le SUV compact et agile, idéal pour les aventures urbaines.', 
+                '../resources/X1NOIR.png', 
+                '220 900 DT', 
+                {
+                  moteur: 'Moteur 4 cylindres TwinPower Turbo',
+                  puissance: '204 chevaux',
+                  consommation: '7,2 L / 100 km',
+                  options: [
+                    'xDrive (transmission intégrale)',
+                    'Caméra de recul',
+                    'Système de navigation Professional',
+                    'Toit panoramique'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW X1', '220 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!--voiture 5-->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/X5NOIR.jpg" class="card-img-top" alt="BMW X5">
+          <div class="card-body">
+            <h5 class="card-title">BMW X5</h5>
+            <p class="card-text">Le SUV de luxe qui allie puissance et raffinement.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/X5NOIR.jpg')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/X5BLEU.jpg')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/X5BLANC.jpg')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW X5', 
+                'L\'icône du SUV premium.', 
+                '../resources/X5NOIR.jpg', 
+                '300 900 DT', 
+                {
+                  moteur: 'Moteur 6 cylindres en ligne 3.0L',
+                  puissance: '340 chevaux',
+                  consommation: '8,5 L / 100 km',
+                  options: [
+                    'Suspension pneumatique adaptative',
+                    'Système audio Bowers & Wilkins',
+                    'Sièges massants',
+                    'Pack xOffroad'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW X5', '300 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Voiture 6 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/X7NOIR.jpg" class="card-img-top" alt="BMW X7">
+          <div class="card-body">
+            <h5 class="card-title">BMW X7</h5>
+            <p class="card-text">Le summum du luxe et de l'espace, une expérience premium ultime.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/X7NOIR.jpg')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/X7BLEU.jpg')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/X7BLANC.jpg')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW X7', 
+                'Le summum du luxe et de l\'espace.', 
+                '../resources/X7NOIR.jpg', 
+                '350 900 DT', 
+                {
+                  moteur: 'Moteur V8 4.4L M TwinPower Turbo',
+                  puissance: '530 chevaux',
+                  consommation: '11,4 L / 100 km',
+                  options: [
+                    'Executive Lounge avec sièges massants',
+                    'Sky Lounge panoramique',
+                    'Système de divertissement arrière',
+                    'Climatisation automatique 5 zones'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW X7', '350 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Voiture 7 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/M2NOIR.webp" class="card-img-top" alt="BMW M2">
+          <div class="card-body">
+            <h5 class="card-title">BMW M2</h5>
+            <p class="card-text">La sportive compacte ultime, conçue pour les sensations fortes.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/M2NOIR.webp')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/M2BLEU.webp')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/M2BLANC.jpg')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW M2', 
+                'La sportive compacte ultime.', 
+                '../resources/M2NOIR.webp', 
+                '280 900 DT', 
+                {
+                  moteur: 'Moteur 6 cylindres en ligne 3.0L TwinPower Turbo',
+                  puissance: '460 chevaux',
+                  consommation: '9,8 L / 100 km',
+                  options: [
+                    'Différentiel M Sport actif',
+                    'Freins M Sport composites',
+                    'Sièges M Sport en cuir Merino',
+                    'Mode M Drift Analyser'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW M2', '280 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Voiture 8 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/m4noir.jpg" class="card-img-top" alt="BMW M4">
+          <div class="card-body">
+            <h5 class="card-title">BMW M4 Competition</h5>
+            <p class="card-text">L'incarnation de la performance pure, un coupé sportif d'exception.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/m4noir.jpg')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/m4bleu.jpg')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/m4blanc.jpg')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW M4 Competition', 
+                'L\'incarnation de la performance pure.', 
+                '../resources/m4noir.jpg', 
+                '320 900 DT', 
+                {
+                  moteur: 'Moteur 6 cylindres en ligne 3.0L M TwinPower Turbo',
+                  puissance: '510 chevaux',
+                  consommation: '10,2 L / 100 km',
+                  options: [
+                    'M xDrive transmission intégrale',
+                    'Sièges M Carbon baquets',
+                    'Freins M carbone-céramique',
+                    'Pack Competition'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW M4 Competition', '320 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Voiture 9 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="../resources/m8noir.jpg" class="card-img-top" alt="BMW M8">
+          <div class="card-body">
+            <h5 class="card-title">BMW M8 Competition</h5>
+            <p class="card-text">Le grand tourisme le plus puissant de BMW, luxe et performances ultimes.</p>
+            
+            <!-- Choix de couleur -->
+            <p class="mb-2">Choisissez une couleur :</p>
+            <div class="btn-group" role="group" aria-label="Choix de couleur">
+              <button type="button" class="btn btn-dark btn-sm" onclick="changeCarColor(this, '../resources/m8noir.jpg')">Noir</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="changeCarColor(this, '../resources/m8bleu.jpg')">Bleu</button>
+              <button type="button" class="btn btn-light btn-sm" onclick="changeCarColor(this, '../resources/m8blanc.png')">Blanc</button>
+            </div>
+  
+            <!-- Bouton pour les détails -->
+            <button 
+              class="btn btn-primary mt-3 btn-details" 
+              onclick="openPopup(
+                'BMW M8 Competition', 
+                'Le grand tourisme le plus puissant de BMW.', 
+                '../resources/m8noir.jpg', 
+                '400 900 DT', 
+                {
+                  moteur: 'Moteur V8 4.4L M TwinPower Turbo',
+                  puissance: '625 chevaux',
+                  consommation: '10,5 L / 100 km',
+                  options: [
+                    'Pack M Driver professionnel',
+                    'Système audio Bowers & Wilkins Diamond',
+                    'Freins M carbone-céramique',
+                    'Pack M Carbon extérieur complet'
+                  ]
+                }
+              )">
+              Voir les détails
+            </button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('BMW M8 Competition', '400 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- piece 1 -->
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/btr-s1.jpg" class="card-img-top" alt="Batterie BMW">
+          <div class="card-body">
+            <h5 class="card-title">Batterie d'origine BMW Serie 1</h5>
+            <p class="card-text">Batterie AGM 12V 80Ah 800A pour BMW Série 1.</p>
+            <p class="price">690 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Batterie d\'origine BMW',
+              'Batterie AGM haute performance pour BMW Série 1.',
+              '../resources/btr-s1.jpg',
+              '690 DT',
+              {
+                reference: '61216924023',
+                moteur: 'AGM (Absorbent Glass Mat)',
+                puissance: '800A',
+                consommation: '80Ah',
+                specs: {
+                  voltage: '12V'
+                },
+                compatibilite: [
+                  'BMW Série 1 (F20/F21)',
+                  'BMW Série 1 (F40)'
+                ],
+                options: [
+                  'Technologie Start/Stop',
+                  'Garantie 2 ans',
+                  'Installation gratuite',
+                  'Recyclage de l\'ancienne batterie inclus'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Batterie d\'origine BMW', '690 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- piece 2 -->
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/btr-x5.jpg" class="card-img-top" alt="Batterie BMW X5">
+          <div class="card-body">
+            <h5 class="card-title">Batterie d'origine BMW X5</h5>
+            <p class="card-text">Batterie AGM 12V 105Ah 950A pour BMW X5.</p>
+            <p class="price">950 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Batterie d\'origine BMW X5',
+              'Batterie AGM haute performance pour BMW X5.',
+              '../resources/btr-x5.jpg',
+              '950 DT',
+              {
+                reference: '61217586964',
+                moteur: 'AGM (Absorbent Glass Mat)',
+                puissance: '950A',
+                consommation: '105Ah',
+                specs: {
+                  voltage: '12V'
+                },
+                compatibilite: [
+                  'BMW X5 (F15)',
+                  'BMW X5 (G05)'
+                ],
+                options: [
+                  'Technologie Start/Stop',
+                  'Garantie 2 ans',
+                  'Installation gratuite',
+                  'Recyclage de l\'ancienne batterie inclus'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Batterie d\'origine BMW X5', '950 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- piece 2 -->
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/btr-m4.jpg" class="card-img-top" alt="Batterie BMW M4">
+          <div class="card-body">
+            <h5 class="card-title">Batterie d'origine BMW M4</h5>
+            <p class="card-text">Batterie AGM Haute Performance 12V 80Ah 800A pour BMW M4.</p>
+            <p class="price">790 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Batterie d\'origine BMW M4',
+              'Batterie AGM haute performance pour BMW M4.',
+              '../resources/btr-m4.jpg',
+              '790 DT',
+              {
+                reference: '61216924023',
+                moteur: 'AGM (Absorbent Glass Mat)',
+                puissance: '800A',
+                consommation: '80Ah',
+                specs: {
+                  voltage: '12V'
+                },
+                compatibilite: [
+                  'BMW M4 (F82)',
+                  'BMW M4 (G82)',
+                  'BMW M4 Competition'
+                ],
+                options: [
+                  'Technologie Start/Stop',
+                  'Garantie 2 ans BMW',
+                  'Installation incluse',
+                  'Recyclage de l\'ancienne batterie inclus',
+                ]
+              }
+            )">Voir les détails</button>
+      
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Batterie d\'origine BMW M4', '790 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/mo-S2.jpg" class="card-img-top" alt="Moteur BMW Série 2">
+          <div class="card-body">
+            <h5 class="card-title">Moteur d'origine BMW Série 2</h5>
+            <p class="card-text">Moteur 2.0L BMW TwinPower Turbo 4 cylindres en ligne.</p>
+            <p class="price">Prix sur demande</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Moteur d\'origine BMW Série 2',
+              'Moteur 2.0L BMW TwinPower Turbo pour BMW Série 2.',
+              '../resources/mo-S2.jpg',
+              'Prix sur demande',
+              {
+                reference: 'S55B30T0',
+                moteur: '3.0L M TwinPower Turbo',
+                puissance: '410 ch',
+                consommation: '9.6L/100km',
+                specs: {
+                  cylindree: '2.0L',
+                  architecture: '4 cylindres en ligne',
+                  turbo: 'TwinPower Turbo'
+                },
+                compatibilite: [
+                  'BMW Série 2 (F22)',
+                  'BMW Série 2 Gran Coupé (F44)'
+                ],
+                options: [
+                  'Technologie TwinPower Turbo',
+                  'Système de gestion thermique optimisé',
+                  'Garantie 2 ans BMW',
+                  'Installation par technicien certifié'
+                ]
+              }
+            )">Voir les détails</button>
+      
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Batterie d\'origine BMW M4', '790 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/mo-X1.jpg" class="card-img-top" alt="Moteur BMW X1">
+          <div class="card-body">
+            <h5 class="card-title">Moteur d'origine BMW X1</h5>
+            <p class="card-text">Moteur 2.0L BMW TwinPower Turbo 4 cylindres en ligne.</p>
+            <p class="price">Prix sur demande</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Moteur d\'origine BMW X1',
+              'Moteur haute performance pour BMW X1.',
+              '../resources/mo-X1.jpg',
+              'Prix sur demande',
+              {
+                reference: 'B48A20',
+                moteur: '2.0L TwinPower Turbo',
+                puissance: '192 ch',
+                consommation: '6.3 L/100 km',
+                specs: {
+                  cylindree: '2.0L',
+                  architecture: '4 cylindres en ligne'
+                },
+                compatibilite: [
+                  'BMW X1 (F48)',
+                  'BMW X1 (U11)'
+                ],
+                options: [
+                  'Technologie TwinPower Turbo',
+                  'Système Start/Stop',
+                  'Garantie constructeur',
+                  'Installation par technicien BMW'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Moteur d\'origine BMW X1', 'Prix sur demande')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/mo-M8.jpg" class="card-img-top" alt="Moteur BMW M8">
+          <div class="card-body">
+            <h5 class="card-title">Moteur d'origine BMW M8</h5>
+            <p class="card-text">Moteur 4.4L V8 BMW M TwinPower Turbo</p>
+            <p class="price">Prix sur demande</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Moteur d\'origine BMW M8',
+              'Moteur haute performance pour BMW M8.',
+              '../resources/mo-M8.jpg',
+              'Prix sur demande',
+              {
+                reference: 'S63B44T4',
+                moteur: '4.4L V8 TwinPower Turbo',
+                puissance: '625 ch',
+                consommation: '12.1 L/100 km',
+                specs: {
+                  cylindree: '4.4L',
+                  architecture: 'V8',
+                  turbo: 'Bi-turbo'
+                },
+                compatibilite: [
+                  'BMW M8 Coupé',
+                  'BMW M8 Cabriolet',
+                  'BMW M8 Gran Coupé'
+                ],
+                options: [
+                  'Technologie M TwinPower Turbo',
+                  'Système de refroidissement optimisé',
+                  'Garantie constructeur',
+                  'Installation par technicien certifié BMW'
+                ]
+              }
+            )">Voir les détails</button>
+      
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Moteur d\'origine BMW M8', 'Prix sur demande')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/rad-s3.jpg" class="card-img-top" alt="Radiateur BMW Série 3">
+          <div class="card-body">
+            <h5 class="card-title">Radiateur d'origine BMW Série 3</h5>
+            <p class="card-text">Radiateur de refroidissement moteur pour BMW Série 3.</p>
+            <p class="price">590 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Radiateur d\'origine BMW Série 3',
+              'Radiateur de refroidissement haute performance pour BMW Série 3.',
+              '../resources/rad-s3.jpg',
+              '590 DT',
+              {
+                reference: '17117788903',
+                moteur: '2.0L - 3.0L',
+                puissance: '400W',
+                consommation: '9L/100km',
+                specs: {
+                  dimensions: '650 x 440 x 32mm',
+                  materiau: 'Aluminium',
+                  capacite: '7.5L'
+                },
+                compatibilite: [
+                  'BMW Série 3 (F30/F31)',
+                  'BMW Série 3 (G20/G21)',
+                  'BMW M340i'
+                ],
+                options: [
+                  'Technologie de refroidissement optimisée',
+                  'Garantie 2 ans BMW',
+                  'Installation incluse',
+                  'Test de pression inclus'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Radiateur d\'origine BMW Série 3', '590 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/rad-x7.jpg" class="card-img-top" alt="Radiateur BMW X7">
+          <div class="card-body">
+            <h5 class="card-title">Radiateur d'origine BMW X7</h5>
+            <p class="card-text">Radiateur de refroidissement haute performance pour BMW X7.</p>
+            <p class="price">1 890 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Radiateur d\'origine BMW X7',
+              'Radiateur de refroidissement haute performance avec technologie BMW EfficientDynamics.',
+              '../resources/rad-x7.jpg',
+              '1 890 DT',
+              {
+                reference: '17117590019',
+                moteur: 'Compatible 3.0L et 4.4L',
+                puissance: '12500W',
+                consommation: '9.8L/100km',
+                specs: {
+                  capacite: '12.5 litres',
+                  materiaux: 'Aluminium haute densité'
+                },
+                compatibilite: [
+                  'BMW X7 xDrive40i',
+                  'BMW X7 M50i',
+                  'BMW X7 xDrive40d'
+                ],
+                options: [
+                  'Technologie EfficientDynamics',
+                  'Système de refroidissement optimisé',
+                  'Protection anti-corrosion',
+                  'Garantie 2 ans BMW',
+                  'Installation par technicien certifié'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Radiateur d\'origine BMW X7', '1 890 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/rad-m2.jpg" class="card-img-top" alt="Radiateur BMW M2">
+          <div class="card-body">
+            <h5 class="card-title">Radiateur d'origine BMW M2</h5>
+            <p class="card-text">Radiateur haute performance pour BMW M2</p>
+            <p class="price">1 200 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Radiateur d\'origine BMW M2',
+              'Radiateur haute performance pour refroidissement optimal.',
+              '../resources/rad-m2.jpg',
+              '1 200 DT',
+              {
+                reference: '17117547060',
+                moteur: 'S55B30 3.0L TwinPower Turbo',
+                puissance: '410 ch',
+                consommation: '8.5L/100km',
+                specs: {
+                  type: 'Radiateur aluminium',
+                  capacite: '7.5L'
+                },
+                compatibilite: [
+                  'BMW M2 Competition',
+                  'BMW M2 CS'
+                ],
+                options: [
+                  'Technologie de refroidissement M Performance',
+                  'Garantie 2 ans BMW',
+                  'Installation par technicien certifié',
+                  'Kit de montage inclus'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Radiateur d\'origine BMW M2', '1 200 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/amort-m4.jpg" class="card-img-top" alt="Amortisseur BMW M4">
+          <div class="card-body">
+            <h5 class="card-title">Amortisseur BMW M4</h5>
+            <p class="card-text">Amortisseur Sport M Performance pour BMW M4</p>
+            <p class="price">900 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Amortisseur BMW M4',
+              'Amortisseur Sport M Performance pour une tenue de route optimale.',
+              '../resources/amort-m4.jpg',
+              '2 900 DT',
+              {
+                reference: '31322284853',
+                type: 'Sport M Performance',
+                puissance: 'Réglage Sport+',
+                specs: {
+                  technologie: 'Adaptive M',
+                  position: 'Avant/Arrière',
+                  reglage: 'Électronique'
+                },
+                compatibilite: [
+                  'BMW M4 (F82)',
+                  'BMW M4 (G82)',
+                  'BMW M4 Competition'
+                ],
+                options: [
+                  'Technologie Adaptive M',
+                  'Réglage électronique',
+                  'Mode Sport+',
+                  'Installation par technicien BMW',
+                  'Garantie 2 ans constructeur'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Amortisseur BMW M4', '2 900 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/amort-x1.jpg" class="card-img-top" alt="Amortisseur BMW X1">
+          <div class="card-body">
+            <h5 class="card-title">Amortisseur BMW X1</h5>
+            <p class="card-text">Amortisseur avant d'origine pour BMW X1.</p>
+            <p class="price">450 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Amortisseur BMW X1',
+              'Amortisseur avant d\'origine pour BMW X1 avec technologie adaptative.',
+              '../resources/amort-x1.jpg',
+              '450 DT',
+              {
+                reference: '31316796940',
+                moteur: 'Hydraulique à gaz',
+                puissance: '2100N',
+                consommation: '180mm',
+                specs: {
+                  type: 'Avant',
+                  course: '180mm',
+                  pression: '2100N'
+                },
+                compatibilite: [
+                  'BMW X1 (E84)',
+                  'BMW X1 (F48)',
+                  'BMW X1 sDrive',
+                  'BMW X1 xDrive'
+                ],
+                options: [
+                  'Technologie adaptative',
+                  'Garantie 2 ans',
+                  'Installation incluse',
+                  'Kit de montage inclus'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Amortisseur BMW X1', '450 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card part-item">
+          <img src="../resources/amort-s3.jpg" class="card-img-top" alt="Amortisseur BMW Série 3">
+          <div class="card-body">
+            <h5 class="card-title">Amortisseur BMW Série 3</h5>
+            <p class="card-text">Amortisseur Sport M Performance pour BMW Série 3</p>
+            <p class="price">890 DT</p>
+            
+            <!-- Bouton pour les détails -->
+            <button class="btn btn-primary mt-3 btn-details" onclick="openPopup(
+              'Amortisseur BMW Série 3',
+              'Amortisseur Sport M Performance pour une tenue de route optimale.',
+              '../resources/amort-s3.jpg',
+              '890 DT',
+              {
+                reference: '31326875359',
+                moteur: 'Hydraulique à gaz',
+                puissance: '2100N',
+                consommation: 'Course 152mm',
+                specs: {
+                  type: 'Bilstein B6',
+                  technologie: 'Monotube pressurisé'
+                },
+                compatibilite: [
+                  'BMW Série 3 (G20)',
+                  'BMW Série 3 (F30/F31)',
+                  'BMW Série 3 M Sport'
+                ],
+                options: [
+                  'Technologie Sport adaptative',
+                  'Réglage sport M Performance',
+                  'Garantie 2 ans',
+                  'Installation par technicien certifié BMW'
+                ]
+              }
+            )">Voir les détails</button>
+
+            <!-- Bouton pour ajouter au panier -->
+            <button class="btn btn-success mt-2 btn-add-to-cart" onclick="addToCart('Amortisseur BMW Série 3', '890 DT')">
+              Ajouter au panier
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Pop-up pour les détails -->
+<div id="carDetailsPopup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closePopup()">&times;</span>
+    <img id="popupCarImage" src="../resources/btr-X5.jpg" class="img-fluid mb-3">
+    <h5 id="popupCarTitle"></h5>
+    <p id="popupCarDescription"></p>
+    <p id="popupCarPrice"></p>
+    <hr>
+    <!-- Section des spécifications -->
+    <div id="popupCarSpecs">
+      <h6>Spécifications techniques :</h6>
+      <p><strong>Moteur :</strong> <span id="popupCarEngine"></span></p>
+      <p><strong>Puissance :</strong> <span id="popupCarPower"></span></p>
+      <p><strong>Consommation :</strong> <span id="popupCarConsumption"></span></p>
+    </div>
+    <!-- Options disponibles -->
+    <div id="popupCarOptions">
+      <h6>Options et équipements :</h6>
+      <ul id="popupCarOptionList"></ul>
+    </div>
+    <hr>
+    <!-- Actions -->
+    <button class="btn btn-warning" onclick="generateQuote('BMW Série 1')">Demander un devis</button>
+    <button class="btn btn-info" onclick="scheduleTestDrive('BMW Série 1')">Programmer un essai</button>
+  </div>
+</div>
+<!-- Arrière-plan cliquable -->
+<div id="carDetailsPopupBackground" class="popup-background" onclick="closePopup()">
+  <div id="carDetailsPopup" class="popup" onclick="event.stopPropagation()">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <img id="popupCarImage" src="../resources/btr-s1.jpg"  class="img-fluid mb-3">
+      <h5 id="popupCarTitle"></h5>
+      <p id="popupCarDescription"></p>
+      <p id="popupCarPrice"></p>
+      <hr>
+    
+    </div>
+  </div>
+</div>
+
+
+  <!-- Panier -->
+  <div id="cartPopup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closeCartPopup()">&times;</span>
+      <h5>Votre Panier</h5>
+      <div id="cartItems"></div>
+      <p class="mt-3">Total: <span id="cartTotal">0</span> </p>
+      <button class="btn btn-primary" onclick="checkout()">Passer la commande</button>
+    </div>
+  </div>
+  <div id="navbar">
+    <button id="cartButton" class="btn btn-primary">
+      🛒 Panier (<span id="cartCount">0</span>)
+    </button>
+  </div>
+  
+  
+  <!-- Pied de page -->
+  <footer class="bg-dark text-center text-white p-3 mt-5">
+    <p>© 2024 BMW Fan Hub. Tous droits réservés.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../js/voiture.js"></script>
+</body>
+</html>

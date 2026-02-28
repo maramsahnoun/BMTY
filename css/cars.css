@@ -1,0 +1,231 @@
+.hero-cars {
+  height: 50vh;
+  background: url('../resources/bmw_background.jpg') no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-cars .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero-cars .hero-title {
+  margin-top: 100PX;
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.hero-cars .hero-subtitle {
+  color: #cccccc;
+  font-size: 1.5rem;
+}
+
+.card {
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+.btn-group .btn {
+    margin-right: 5px; /* Espacement entre les boutons */
+  }
+  
+  .btn-group .btn-dark {
+    background-color: #333;
+    color: #fff;
+  }
+  
+  .btn-group .btn-light {
+    background-color: #f9f9f9;
+    color: #333;
+    border: 1px solid #ccc;
+  }
+  
+  .btn-group .btn-primary:hover, 
+  .btn-group .btn-dark:hover, 
+  .btn-group .btn-light:hover {
+    transform: scale(1.1); /* Légère animation au survol */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  .card-img-top {
+    transition: all 0.3s ease-in-out;
+  }
+/* Fixer la taille des images */
+.card-img-top {
+    width: 100%; /* Adapte à la largeur de la carte */
+    height: 200px; /* Hauteur fixe pour toutes les images */
+    object-fit: cover; /* Coupe l'image pour qu'elle s'adapte sans déformer */
+    border-radius: 5px; /* Optionnel : arrondi des bords pour un look plus doux */
+  }
+  
+  /* Assurer une taille constante pour les cartes */
+  .card {
+    height: 435px; /* Fixe une hauteur pour toutes les cartes */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  /* Pop-up */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup.show {
+  display: flex;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  margin-top: 10px;
+}
+
+.popup-content img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.popup-content h5 {
+  margin-top: 10px;
+  font-size: 1.5rem;
+}
+
+.popup-content p {
+  font-size: 1rem;
+  margin-top: 10px;
+  color: #555;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.close-btn:hover {
+  color: red;
+}
+
+/* Style du compteur dans le bouton du panier */
+#cartButton {
+  position: relative;
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+#cartCount {
+  font-weight: bold;
+  color: white;
+}
+
+/* Bouton Ajouter au panier */
+.add-to-cart {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #218838;
+}
+#cartTable {
+  margin-top: 20px;
+}
+#cartTotal {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Style pour le bouton supprimer */
+.btn-remove {
+    background-color: #dc3545;  /* Rouge Bootstrap */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-remove:hover {
+    background-color: #c82333;  /* Rouge plus foncé au survol */
+    transform: scale(1.05);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-remove i {
+    margin-right: 5px;
+}
+/* Style pour le popup */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow-y: auto; /* Permet le défilement vertical */
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  width: 30%;
+  max-width: 800px;
+  max-height: 90vh; /* Hauteur maximale de 90% de la fenêtre */
+  overflow-y: auto; /* Défilement pour le contenu */
+}
+
+/* Style pour le bouton de fermeture */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.close-btn:hover {
+  color: #0066b2;
+}

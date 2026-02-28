@@ -1,0 +1,172 @@
+/* Corps de la page */
+body {
+  background: url('../resources/bmw_background.jpg') no-repeat center center fixed; /* GIF en arrière-plan */
+  background-size: cover; /* Adapte l'image à l'écran */
+  font-family: 'Arial', sans-serif;
+  color: #ffffff; /* Texte blanc par défaut */
+  margin: 0;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Superposition sombre sur le GIF */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75); /* Couche sombre améliorée */
+  z-index: -1;
+}
+
+/* Header avec GIF en arrière-plan */
+.hero-login {
+  height: 60vh; /* Prend 60% de la hauteur de l'écran */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-login .hero-title {
+  font-size: 3.5rem; /* Grand titre */
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.8); /* Ombre sur le texte */
+  animation: fadeInDown 1.5s ease;
+}
+
+.hero-login .hero-subtitle {
+  font-size: 1.5rem;
+  color: #cccccc; /* Sous-titre avec couleur atténuée */
+  font-weight: 300;
+  text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.7); /* Effet d'ombre */
+  animation: fadeInUp 2s ease;
+}
+
+/* Formulaire */
+.form-login {
+  max-width: 600px;
+  margin: -50px auto 0 auto; /* Surélève légèrement le formulaire */
+  background: rgba(255, 255, 255, 0.2); /* Fond semi-transparent */
+  padding: 30px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px); /* Effet flou derrière le formulaire */
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5); /* Ombre élégante */
+  animation: fadeIn 1.5s ease;
+}
+
+/* Champs de formulaire */
+.form-login .form-group label {
+  color: #ffffff; /* Couleur blanche pour les labels */
+  font-weight: bold;
+}
+
+.form-login .form-control {
+  background: rgba(255, 255, 255, 0.3); /* Fond semi-transparent pour les champs */
+  border: 1px solid #007bff; /* Bordure bleue */
+  color: #ffffff; /* Texte blanc */
+  border-radius: 5px;
+  padding: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Légère ombre */
+  transition: all 0.3s ease;
+}
+
+.form-login .form-control:focus {
+  background: rgba(255, 255, 255, 0.5);
+  border-color: #0056b3; /* Bordure bleue foncée au focus */
+  box-shadow: 0px 8px 15px rgba(0, 91, 187, 0.5); /* Ombre au focus */
+  color: #ffffff;
+}
+
+/* Bouton de connexion */
+.form-login button {
+  background: linear-gradient(90deg, #007bff, #0056b3); /* Dégradé bleu */
+  border: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 10px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.form-login button:hover {
+  background: linear-gradient(90deg, #0056b3, #003580); /* Dégradé plus foncé au survol */
+  box-shadow: 0px 10px 30px rgba(0, 91, 187, 0.7); /* Ombre renforcée */
+  transform: translateY(-3px); /* Légère animation */
+}
+
+/* Texte sous le formulaire */
+.form-login p {
+  color: #cccccc;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.form-login p a {
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.form-login p a:hover {
+  color: #0056b3;
+}
+
+/* Pied de page */
+footer {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  color: #cccccc; /* Texte atténué */
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.container_mt-5{
+  padding-bottom: 300px;
+}
+.text-center_mb-4{
+  padding-bottom: 100px;
+  text-align: center;
+}
